@@ -1,0 +1,3 @@
+.env variables:
+GEMINI_API_KEY
+JWT_SECRET

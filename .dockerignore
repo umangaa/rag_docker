@@ -1,0 +1,13 @@
+.venv
+venv
+__pycache__
+*.pyc
+*.pyo
+.git
+.gitignore
+.env
+data/vector_store
+notebooks
+.pytest_cache
+.DS_Store
+*.md
